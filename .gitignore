@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (keep GOOGLE_API_KEY out of git)
+.env
+.env.*
+!.env.example
+
+# Vercel & misc
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.DS_Store
